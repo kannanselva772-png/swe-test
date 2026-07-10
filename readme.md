@@ -6,6 +6,8 @@ A modern web application built with React, providing a fast and interactive user
 
 This is a React application that leverages the power of React's component-based architecture to build dynamic and responsive user interfaces. React is a JavaScript library for building user interfaces, maintained by Meta and a community of individual developers and companies. It allows developers to create reusable UI components and efficiently update and render the right components when data changes.
 
+**Key Concept:** React apps are built using reusable components that manage their own state, enabling modular development and making it easier to build, maintain, and scale complex user interfaces.
+
 ## Prerequisites
 
 Before you begin, ensure you have the following installed on your system:
